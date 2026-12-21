@@ -5,7 +5,7 @@ Software developer in North Vancouver, BC. I build web applications and data-dri
 - 🛠️ Production experience building and supporting business applications at Diamond Resorts and Club Intrawest, and earlier on enterprise payroll, insurance and utilities systems
 - 🎓 Former Program Head of BCIT's Software Systems Developer program, where I taught C#, .NET, web development, databases and application security
 - 🤖 I use AI-assisted development (Claude Code) and review and test every change before it's merged
-- 📚 Currently: building my Node.js and React skills, and studying for an MA in Learning and Technology at Royal Roads University
+- 📜 Currently: building my Node.js and React skills, and studying for an MA in Learning and Technology at Royal Roads University
 
 ## Tech
 
