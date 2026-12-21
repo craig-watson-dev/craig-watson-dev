@@ -1,16 +1,19 @@
-## Hi there 👋
+# Craig Watson
 
-<!--
-**craig-watson-dev/craig-watson-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software developer in North Vancouver, BC. I build web applications and data-driven systems on .NET and SQL Server.
 
-Here are some ideas to get you started:
+- 🛠️ Production experience building and supporting business applications at Diamond Resorts and Club Intrawest, and earlier on enterprise payroll, insurance and utilities systems
+- 🎓 Former Program Head of BCIT's Software Systems Developer program, where I taught C#, .NET, web development, databases and application security
+- 🤖 I use AI-assisted development (Claude Code) and review and test every change before it's merged
+- 📚 Currently: building my Node.js and React skills, and studying for an MA in Learning and Technology at Royal Roads University
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech
+
+**Languages:** C#, JavaScript, TypeScript, SQL, HTML, CSS  
+**Frameworks:** ASP.NET Core MVC, ASP.NET MVC, Entity Framework Core, React  
+**Databases:** SQL Server, Oracle, DB2, SQLite  
+**Tools:** Visual Studio, VS Code, Git, GitHub
+
+## Find me
+
+[LinkedIn](https://linkedin.com/in/craig-watson) · [MALAT blog](https://malat-webspace.royalroads.ca/rru322/)
