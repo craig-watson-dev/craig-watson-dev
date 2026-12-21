@@ -12,7 +12,7 @@ Software developer in North Vancouver, BC. I build web applications and data-dri
 **Languages:** C#, JavaScript, TypeScript, SQL, HTML, CSS  
 **Frameworks:** ASP.NET Core MVC, ASP.NET MVC, Entity Framework Core, React  
 **Databases:** SQL Server, Oracle, DB2, SQLite  
-**Tools:** Visual Studio, VS Code, Git, GitHub
+**Tools:** Visual Studio, VS Code, Git, GitHub, Azure DevOps
 
 ## Find me
 
